@@ -1,0 +1,56 @@
+@import "tailwindcss" source("../..");
+
+@theme {
+  --color-paper: #f4f2ec;
+  --color-ink: #192b27;
+  --color-muted: #66736d;
+  --color-accent: #d75c3b;
+  --color-rule: #d8d8cf;
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+}
+
+@keyframes portfolio-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.portfolio-marquee-track {
+  animation: portfolio-marquee 28s linear infinite;
+  will-change: transform;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .portfolio-marquee-track {
+    animation: none;
+    transform: translateX(-25%);
+  }
+}

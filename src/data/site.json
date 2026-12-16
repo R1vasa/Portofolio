@@ -1,0 +1,16 @@
+{
+  "name": "Muhammad Rafi Hasbi Saviar",
+  "shortName": "Rafi",
+  "role": "Frontend Developer",
+  "bio": "Information Systems student at Universitas Brawijaya with an interest in UI/UX Design and Frontend Development. Experienced in working on academic and collaborative projects involving website development, user interface design, UX research, and interactive prototyping. Familiar with Figma, JavaScript, React.js, Next.js, Tailwind CSS, and Bootstrap. Eager to apply technical and analytical skills, gain practical industry experience, and contribute to real-world digital product development.",
+  "photo": "/images/profile.webp",
+  "heroPhoto": "/images/profile-cutout.webp",
+  "email": "muh.rafihasbi@gmail.com",
+  "socialLinks": {
+    "linkedin": "https://www.linkedin.com/in/muhammad-rafi-hasbi-saviar-32a3b934a",
+    "github": "https://github.com/R1vasa",
+    "instagram": "",
+    "behance": "",
+    "dribbble": ""
+  }
+}

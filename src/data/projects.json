@@ -1,0 +1,50 @@
+[
+  {
+    "id": "example-web",
+    "slug": "contoh-web-app",
+    "title": "Contoh Web App",
+    "description": "Ganti judul, ringkasan, gambar, dan stack dengan detail proyek Anda.",
+    "category": "web",
+    "techStack": ["Next.js", "TypeScript"],
+    "images": [],
+    "caseStudy": {
+      "problem": "Tambahkan masalah utama yang ingin diselesaikan proyek ini.",
+      "solution": "Jelaskan keputusan dan pendekatan yang Anda gunakan.",
+      "result": "Tambahkan hasil proyek atau dampak yang bisa ditunjukkan."
+    },
+    "links": {},
+    "date": "2026-01-01"
+  },
+  {
+    "id": "example-ui",
+    "slug": "contoh-ui-design",
+    "title": "Contoh UI Design",
+    "description": "Ganti judul, ringkasan, gambar, dan stack dengan detail proyek Anda.",
+    "category": "ui",
+    "techStack": ["Figma", "Design System"],
+    "images": [],
+    "caseStudy": {
+      "problem": "Tambahkan masalah utama yang ingin diselesaikan proyek ini.",
+      "solution": "Jelaskan keputusan dan pendekatan yang Anda gunakan.",
+      "result": "Tambahkan hasil proyek atau dampak yang bisa ditunjukkan."
+    },
+    "links": {},
+    "date": "2026-01-01"
+  },
+  {
+    "id": "example-mobile",
+    "slug": "contoh-mobile-app",
+    "title": "Contoh Mobile App",
+    "description": "Ganti judul, ringkasan, gambar, dan stack dengan detail proyek Anda.",
+    "category": "mobile",
+    "techStack": ["React Native", "TypeScript"],
+    "images": [],
+    "caseStudy": {
+      "problem": "Tambahkan masalah utama yang ingin diselesaikan proyek ini.",
+      "solution": "Jelaskan keputusan dan pendekatan yang Anda gunakan.",
+      "result": "Tambahkan hasil proyek atau dampak yang bisa ditunjukkan."
+    },
+    "links": {},
+    "date": "2026-01-01"
+  }
+]
