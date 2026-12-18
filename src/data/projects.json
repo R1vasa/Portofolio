@@ -1,50 +1,72 @@
 [
   {
-    "id": "example-web",
-    "slug": "contoh-web-app",
-    "title": "Contoh Web App",
-    "description": "Ganti judul, ringkasan, gambar, dan stack dengan detail proyek Anda.",
+    "id": "bioplasma-2026",
+    "slug": "bioplasma-2026-event-website",
+    "title": "BIOPLASMA 2026",
+    "description": "An academic event website developed for BIOPLASMA 2026, organized by the Biology Department at Universitas Brawijaya.",
     "category": "web",
-    "techStack": ["Next.js", "TypeScript"],
+    "techStack": ["Next.js", "Tailwind CSS", "JavaScript"],
     "images": [],
     "caseStudy": {
-      "problem": "Tambahkan masalah utama yang ingin diselesaikan proyek ini.",
-      "solution": "Jelaskan keputusan dan pendekatan yang Anda gunakan.",
-      "result": "Tambahkan hasil proyek atau dampak yang bisa ditunjukkan."
+      "problem": "The event needed a responsive website to present information across multiple event categories.",
+      "solution": "Developed responsive interfaces, built reusable UI components with Next.js and Tailwind CSS, and organized event information for clearer navigation and accessibility.",
+      "result": "Contributed to the development of the BIOPLASMA 2026 event website."
     },
-    "links": {},
-    "date": "2026-01-01"
+    "links": {
+      "demo": "https://bioplasma2026.com"
+    },
+    "date": "2026"
   },
   {
-    "id": "example-ui",
-    "slug": "contoh-ui-design",
-    "title": "Contoh UI Design",
-    "description": "Ganti judul, ringkasan, gambar, dan stack dengan detail proyek Anda.",
+    "id": "pizzanomaly",
+    "slug": "pizzanomaly-restaurant-website",
+    "title": "PizzAnomaly",
+    "description": "An academic restaurant website project featuring menu browsing, product details, a shopping cart, and checkout.",
+    "category": "web",
+    "techStack": ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
+    "images": [],
+    "caseStudy": {
+      "problem": "Customers needed a clear path from browsing restaurant items to placing an order.",
+      "solution": "Built menu and product detail pages, a shopping cart, and checkout. Integrated Supabase for database management, authentication, and product data, with Next.js API endpoints for checkout and order management.",
+      "result": "Created a responsive restaurant ordering experience covering menu discovery, cart management, and checkout."
+    },
+    "links": {},
+    "date": "2025"
+  },
+  {
+    "id": "kopi-rasa-nusantara",
+    "slug": "kopi-rasa-nusantara-pos-kitchen-display",
+    "title": "Kopi Rasa Nusantara",
+    "description": "An academic case study exploring a POS and Kitchen Display System for a coffee shop operating across three branches.",
     "category": "ui",
-    "techStack": ["Figma", "Design System"],
+    "techStack": ["UI/UX Design", "Interface Prototyping"],
     "images": [],
     "caseStudy": {
-      "problem": "Tambahkan masalah utama yang ingin diselesaikan proyek ini.",
-      "solution": "Jelaskan keputusan dan pendekatan yang Anda gunakan.",
-      "result": "Tambahkan hasil proyek atau dampak yang bisa ditunjukkan."
+      "problem": "The coffee shop's operations across three branches presented order-processing and kitchen workflow challenges.",
+      "solution": "Analyzed branch operations and designed a POS and Kitchen Display System concept with interface prototypes for cashier and kitchen workflows.",
+      "result": "Produced interface prototypes focused on supporting order management, kitchen operations, and more efficient order processing."
     },
-    "links": {},
-    "date": "2026-01-01"
+    "links": {
+      "prototype": "https://www.figma.com/proto/FetZGT7YbKrwmh04EMgpDK/Untitled?node-id=2-8&p=f&viewport=-297%2C310%2C0.19&t=ydebVxaokRE0aTpN-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A3&page-id=0%3A1"
+    },
+    "date": "2026"
   },
   {
-    "id": "example-mobile",
-    "slug": "contoh-mobile-app",
-    "title": "Contoh Mobile App",
-    "description": "Ganti judul, ringkasan, gambar, dan stack dengan detail proyek Anda.",
+    "id": "e-portfolio-mobile",
+    "slug": "e-portfolio-mobile-ui-ux-design",
+    "title": "E-Portfolio Mobile App",
+    "description": "A mobile e-portfolio concept for students to showcase projects, articles, activities, and achievements.",
     "category": "mobile",
-    "techStack": ["React Native", "TypeScript"],
+    "techStack": ["UI/UX Design", "Figma", "Interactive Prototyping"],
     "images": [],
     "caseStudy": {
-      "problem": "Tambahkan masalah utama yang ingin diselesaikan proyek ini.",
-      "solution": "Jelaskan keputusan dan pendekatan yang Anda gunakan.",
-      "result": "Tambahkan hasil proyek atau dampak yang bisa ditunjukkan."
+      "problem": "Students needed a way to present their projects, articles, activities, and achievements in one portfolio.",
+      "solution": "Designed profile and portfolio interfaces, mapped flows for adding projects, publishing articles, and uploading achievements, then built interactive prototypes in Figma.",
+      "result": "Created a mobile app prototype covering portfolio management and content publishing workflows."
     },
-    "links": {},
-    "date": "2026-01-01"
+    "links": {
+      "prototype": "https://www.figma.com/proto/IruaqGono8DDNIjpgmtxFx/Untitled?node-id=537-2690&p=f&viewport=-364%2C84%2C0.07&t=OgreBoANbEXEIfiv-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=537%3A2690&page-id=537%3A462"
+    },
+    "date": "2025"
   }
 ]

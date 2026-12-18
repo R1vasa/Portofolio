@@ -25,16 +25,9 @@ export function ProjectGallery() {
   };
 
   return (
-    <section id="projects" className="border-t border-rule px-0 py-[82px] md:px-[7.5%] md:py-[110px]" aria-labelledby="projects-title">
-      <div className="flex flex-col items-start gap-[17px] md:flex-row md:items-end md:justify-between md:gap-8">
-        <div>
-          <p className="mb-[18px] text-[10px] font-semibold tracking-[0.13em] text-accent">GALERI / 01—03</p>
-          <h2 id="projects-title" className="font-display text-[clamp(2.7rem,5vw,4.5rem)] font-normal leading-none tracking-[-0.06em]">Karya pilihan.</h2>
-        </div>
-        <p className="mb-0 max-w-[300px] text-[13px] leading-[1.7] text-muted">Jelajahi proyek berdasarkan jenis karya dan teknologi yang digunakan.</p>
-      </div>
+    <section id="projects" className="px-0 pb-10 md:px-[7.5%] md:pb-15" aria-labelledby="projects-title">
 
-      <div className="mb-[27px] mt-[29px] flex flex-wrap gap-2 md:mt-[42px]" aria-label="Filter kategori proyek">
+      <div className="mb-[27px] mt-[29px] flex flex-wrap gap-2 md:mt-[42px]" aria-label="Filter projects by category">
         {projectCategories.map((category) => {
           const selected = activeCategory === category.id;
           return (
@@ -69,7 +62,7 @@ export function ProjectGallery() {
                 <h3 className="m-0 text-[15px] font-semibold tracking-[-0.02em]"><Link className="hover:text-accent" href={`/projects/${project.slug}`}>{project.title}</Link></h3>
                 <p className="mb-0 mt-2 max-w-[400px] text-xs leading-[1.6] text-muted">{project.description}</p>
               </div>
-              <ul className="m-0 flex min-w-[120px] flex-wrap content-start justify-start gap-1.5 p-0 md:justify-end" aria-label="Teknologi">
+              <ul className="m-0 flex min-w-[120px] flex-wrap content-start justify-start gap-1.5 p-0 md:justify-end" aria-label="Technologies">
                 {project.techStack.map((technology) => <li className="bg-[#e8e6df] px-[7px] py-[5px] text-[9px] whitespace-nowrap text-muted" key={technology}>{technology}</li>)}
               </ul>
             </div>

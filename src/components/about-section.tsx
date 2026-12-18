@@ -17,7 +17,7 @@ const skillGroups = [
     ["Figma", "F", "hover:text-[#a259ff]"], ["VS Code", "<>", "hover:text-[#007acc]"], ["Git", "⑂", "hover:text-[#f05032]"], ["GitHub", "GH", "hover:text-ink"],
   ] },
   { title: "Soft Skills", items: [
-    ["Kolaborasi", "◎", "hover:text-accent"], ["Riset UX", "⌕", "hover:text-accent"], ["Prototyping", "⌘", "hover:text-accent"],
+    ["Collaboration", "◎", "hover:text-accent"], ["UX Research", "⌕", "hover:text-accent"], ["Prototyping", "⌘", "hover:text-accent"],
   ] },
 ];
 
@@ -43,7 +43,7 @@ export function AboutSection() {
       <ScrollReveal className="grid gap-12 md:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] md:gap-20">
         <div>
           <p className="mb-8 text-[clamp(3rem,7vw,6rem)] font-bold leading-[0.92] tracking-[-0.075em] text-accent">About<br /><span className="text-ink">Me</span></p>
-          <ul className="flex list-none flex-wrap gap-3 p-0" aria-label="Media sosial">
+          <ul className="flex list-none flex-wrap gap-3 p-0" aria-label="Social media">
             {socialItems.map((item) => (
               <li key={item.key}>
                 <a

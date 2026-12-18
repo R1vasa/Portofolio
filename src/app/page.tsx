@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { AboutSection } from "@/components/about-section";
 import { HeroPortrait } from "@/components/hero-portrait";
 import { PortfolioSection } from "@/components/portfolio-section";
@@ -25,7 +24,7 @@ export default function HomePage() {
               <span className="pr-8">RAFI HASBI <span className="px-5 text-ink/15">✳</span> RAFI HASBI <span className="px-5 text-ink/15">✳</span> </span>
             </div>
           </div>
-          <HeroPortrait alt={`Foto ${site.name}`} src={site.heroPhoto} />
+          <HeroPortrait alt={`Photo of ${site.name}`} src={site.heroPhoto} />
         </div>
       </section>
 

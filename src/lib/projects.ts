@@ -17,6 +17,7 @@ export type Project = {
   };
   links: {
     demo?: string;
+    prototype?: string;
     repo?: string;
   };
   date: string;
@@ -25,10 +26,10 @@ export type Project = {
 export const projects = projectsData as Project[];
 
 export const projectCategories: { id: ProjectCategory | "all"; label: string }[] = [
-  { id: "all", label: "Semua" },
+  { id: "all", label: "All" },
   { id: "web", label: "Web App" },
   { id: "ui", label: "UI Design" },
-  { id: "mobile", label: "Mobile" },
+  { id: "mobile", label: "Mobile UI" },
 ];
 
 export function getCategoryLabel(category: ProjectCategory) {

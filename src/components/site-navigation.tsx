@@ -42,7 +42,7 @@ export function SiteNavigation() {
   }, []);
 
   return (
-    <nav className="flex items-center gap-3 sm:gap-5 md:gap-9" aria-label="Navigasi utama">
+    <nav className="flex items-center gap-3 sm:gap-5 md:gap-9" aria-label="Main navigation">
       {navigation.map((item) => {
         const isActive = activeSection === item.id;
 
