@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useMemo, useState } from "react";
 import { AnimatedCard } from "@/components/animated-card";
 import {
@@ -49,10 +50,22 @@ export function ProjectGallery() {
       <div className="grid grid-cols-1 gap-[35px] md:grid-cols-2 md:gap-x-[22px] md:gap-y-[42px]" aria-live="polite">
         {visibleProjects.map((project, index) => (
           <AnimatedCard className="min-w-0" delay={index * 0.06} key={project.id}>
-            <Link className={`group relative flex min-h-[clamp(230px,64vw,330px)] flex-col justify-between overflow-hidden p-[21px_23px] text-ink transition hover:-translate-y-[3px] hover:shadow-lg md:min-h-[clamp(210px,27vw,340px)] ${coverColors[project.category]} after:absolute after:-bottom-[132px] after:-right-[68px] after:size-[260px] after:rounded-full after:border after:border-current after:opacity-15 after:transition-transform after:content-[''] hover:after:scale-110`} href={`/projects/${project.slug}`}>
-              <span className="relative z-10 flex justify-between text-[10px] uppercase tracking-[0.1em] text-ink/70">
-                <span>{String(index + 1).padStart(2, "0")}</span>
-                <span>{getCategoryLabel(project.category)}</span>
+            <Link className={`group relative flex min-h-[clamp(230px,64vw,330px)] flex-col justify-between overflow-hidden p-[21px_23px] text-ink transition hover:-translate-y-[3px] hover:shadow-lg md:min-h-[clamp(210px,27vw,340px)] ${coverColors[project.category]} ${project.images.length === 0 ? "after:absolute after:-bottom-[132px] after:-right-[68px] after:size-[260px] after:rounded-full after:border after:border-current after:opacity-15 after:transition-transform after:content-[''] hover:after:scale-110" : ""}`} href={`/projects/${project.slug}`}>
+              {project.images[0] && (
+                <>
+                  <Image
+                    alt={`Preview of ${project.title}`}
+                    className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    src={project.images[0]}
+                  />
+                  <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-paper/95 via-paper/15 to-ink/10" aria-hidden="true" />
+                </>
+              )}
+              <span className="relative z-10 flex justify-between text-[10px] uppercase tracking-[0.1em] text-ink/80">
+                <span className={project.images[0] ? "bg-paper/85 px-2 py-1" : ""}>{String(index + 1).padStart(2, "0")}</span>
+                <span className={project.images[0] ? "bg-paper/85 px-2 py-1" : ""}>{getCategoryLabel(project.category)}</span>
               </span>
               <span className="relative z-10 max-w-[80%] font-display text-[clamp(2.3rem,9vw,3.2rem)] leading-[1.02] tracking-[-0.055em] md:text-[clamp(1.8rem,3.8vw,3.2rem)]">{project.title}</span>
               <span className="absolute bottom-[21px] right-[22px] z-10 grid size-[34px] place-items-center rounded-full border border-ink/30 text-base transition-colors group-hover:bg-ink group-hover:text-paper" aria-hidden="true">↗</span>

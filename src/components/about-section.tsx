@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { safeExternalUrl, site } from "@/lib/site";
 
@@ -9,12 +10,12 @@ const socialItems = [
 
 const skillGroups = [
   { title: "Tech Stack", items: [
-    ["JavaScript", "JS", "hover:text-[#f0c420]"], ["React.js", "⚛", "hover:text-[#61dafb]"], ["Next.js", "N", "hover:text-ink"],
-    ["Tailwind CSS", "≋", "hover:text-[#38bdf8]"], ["Bootstrap", "B", "hover:text-[#7952b3]"], ["Laravel", "L", "hover:text-[#ff2d20]"],
-    ["HTML", "5", "hover:text-[#e34f26]"], ["CSS", "3", "hover:text-[#1572b6]"], ["MySQL", "SQL", "hover:text-[#00758f]"], ["Supabase", "S", "hover:text-[#3ecf8e]"],
+    ["JavaScript", "javascript", "hover:text-[#f0c420]"], ["React.js", "react", "hover:text-[#61dafb]"], ["Next.js", "nextdotjs", "hover:text-ink"],
+    ["Tailwind CSS", "tailwindcss", "hover:text-[#38bdf8]"], ["Bootstrap", "bootstrap", "hover:text-[#7952b3]"], ["Laravel", "laravel", "hover:text-[#ff2d20]"],
+    ["HTML", "html5", "hover:text-[#e34f26]"], ["CSS", "css", "hover:text-[#1572b6]"], ["MySQL", "mysql", "hover:text-[#00758f]"], ["Supabase", "supabase", "hover:text-[#3ecf8e]"],
   ] },
   { title: "Tools", items: [
-    ["Figma", "F", "hover:text-[#a259ff]"], ["VS Code", "<>", "hover:text-[#007acc]"], ["Git", "⑂", "hover:text-[#f05032]"], ["GitHub", "GH", "hover:text-ink"],
+    ["Figma", "figma", "hover:text-[#a259ff]"], ["VS Code", "code-brackets", "hover:text-[#007acc]"], ["Git", "git", "hover:text-[#f05032]"], ["GitHub", "github", "hover:text-ink"],
   ] },
   { title: "Soft Skills", items: [
     ["Collaboration", "◎", "hover:text-accent"], ["UX Research", "⌕", "hover:text-accent"], ["Prototyping", "⌘", "hover:text-accent"],
@@ -35,6 +36,41 @@ function SocialIcon({ name }: { name: string }) {
   }
 
   return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-5 w-5"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg>;
+}
+
+function SkillGroupCard({ group, columns }: { group: (typeof skillGroups)[number]; columns: string }) {
+  return (
+    <section className="rounded-[26px] border border-rule/70 bg-white/75 p-5 shadow-[0_12px_30px_rgba(25,43,39,0.05)] sm:p-7" aria-label={group.title}>
+      <h3 className="mb-6 text-[10px] font-bold uppercase tracking-[0.16em] text-accent">{group.title}</h3>
+      <ul className={`m-0 grid list-none ${columns} gap-x-3 gap-y-5 p-0`}>
+        {group.items.map(([item, mark, color]) => (
+          <li key={item}>
+            <div className={`group flex min-h-[58px] flex-col items-center justify-center gap-2 text-center text-muted/50 transition-colors ${color}`} role="img" aria-label={item}>
+              {mark === "code-brackets" ? (
+                <svg aria-hidden="true" className="h-7 w-7 text-muted/50 transition duration-200 group-hover:-translate-y-0.5 group-hover:text-current" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-14-4 18" />
+                </svg>
+              ) : group.title === "Soft Skills" ? (
+                <span className={`flex h-8 items-center justify-center text-[28px] leading-none transition duration-200 group-hover:-translate-y-0.5 group-hover:text-current`} aria-hidden="true">{mark}</span>
+              ) : (
+                <Image
+                  alt=""
+                  aria-hidden="true"
+                  className="h-7 w-7 object-contain grayscale opacity-50 transition duration-200 group-hover:-translate-y-0.5 group-hover:grayscale-0 group-hover:opacity-100"
+                  src={`https://cdn.simpleicons.org/${mark}`}
+                  loading="lazy"
+                  width={28}
+                  height={28}
+                  unoptimized
+                />
+              )}
+              <span className="text-[9px] leading-tight text-muted transition-colors group-hover:text-ink">{item}</span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
 }
 
 export function AboutSection() {
@@ -78,24 +114,13 @@ export function AboutSection() {
           <p className="max-w-2xl text-sm leading-7 text-muted md:text-base">{site.bio}</p>
           <p className="mt-5 text-xs font-semibold uppercase tracking-[0.1em] text-ink">{site.role}</p>
 
-          <div className="mt-12 grid gap-8 border-t border-rule pt-7 sm:grid-cols-2 xl:grid-cols-3">
-            {skillGroups.map((group) => (
-              <div key={group.title}>
-                <h3 className="mb-5 text-[10px] font-semibold uppercase tracking-[0.13em] text-accent">{group.title}</h3>
-                <ul className="m-0 grid list-none grid-cols-3 gap-x-2 gap-y-4 p-0 sm:grid-cols-3">
-                  {group.items.map(([item, mark, color]) => (
-                    <li key={item}>
-                      <div className={`group flex flex-col items-center gap-2 text-center text-muted/60 transition-colors ${color}`} role="img" aria-label={item}>
-                        <span className="flex h-[58px] w-[58px] items-center justify-center rounded-full border border-ink/15 bg-ink/[0.03] font-semibold tracking-tight transition duration-200 group-hover:-translate-y-1 group-hover:border-current/40 group-hover:bg-white group-hover:text-current">
-                          <span className="text-lg leading-none">{mark}</span>
-                        </span>
-                        <span className="text-[10px] leading-tight text-muted transition-colors group-hover:text-ink">{item}</span>
-                      </div>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+          <div className="mt-12 grid gap-4 border-t border-rule pt-7">
+            <SkillGroupCard columns="grid-cols-5 sm:grid-cols-7 xl:grid-cols-10" group={skillGroups[0]} />
+            <div className="grid gap-4 sm:grid-cols-2">
+              {skillGroups.slice(1).map((group) => (
+                <SkillGroupCard columns="grid-cols-3 sm:grid-cols-4" group={group} key={group.title} />
+              ))}
+            </div>
           </div>
         </div>
       </ScrollReveal>
