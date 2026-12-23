@@ -60,7 +60,7 @@
     "description": "A mobile e-portfolio concept for students to showcase projects, articles, activities, and achievements.",
     "category": "mobile",
     "techStack": ["UI/UX Design", "Figma", "Interactive Prototyping"],
-    "images": ["/images/E-Portofolio.jpeg"],
+    "images": ["/images/E-portofolio.jpeg"],
     "caseStudy": {
       "problem": "Students needed a way to present their projects, articles, activities, and achievements in one portfolio.",
       "solution": "Designed profile and portfolio interfaces, mapped flows for adding projects, publishing articles, and uploading achievements, then built interactive prototypes in Figma.",
