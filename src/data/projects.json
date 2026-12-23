@@ -6,7 +6,7 @@
     "description": "An academic event website developed for BIOPLASMA 2026, organized by the Biology Department at Universitas Brawijaya.",
     "category": "web",
     "techStack": ["Next.js", "Tailwind CSS", "JavaScript"],
-    "images": ["/images/Bioplasma.png"],
+    "images": ["/images/Bioplasma.webp"],
     "caseStudy": {
       "problem": "The event needed a responsive website to present information across multiple event categories.",
       "solution": "Developed responsive interfaces, built reusable UI components with Next.js and Tailwind CSS, and organized event information for clearer navigation and accessibility.",
@@ -24,7 +24,7 @@
     "description": "An academic restaurant website project featuring menu browsing, product details, a shopping cart, and checkout.",
     "category": "web",
     "techStack": ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
-    "images": ["/images/Pizzanomaly.png"],
+    "images": ["/images/Pizzanomaly.webp"],
     "caseStudy": {
       "problem": "Customers needed a clear path from browsing restaurant items to placing an order.",
       "solution": "Built menu and product detail pages, a shopping cart, and checkout. Integrated Supabase for database management, authentication, and product data, with Next.js API endpoints for checkout and order management.",
@@ -42,7 +42,7 @@
     "description": "An academic case study exploring a POS and Kitchen Display System for a coffee shop operating across three branches.",
     "category": "ui",
     "techStack": ["UI/UX Design", "Interface Prototyping"],
-    "images": ["/images/KopiNusantara.jpeg"],
+    "images": ["/images/KopiNusantara.webp"],
     "caseStudy": {
       "problem": "The coffee shop's operations across three branches presented order-processing and kitchen workflow challenges.",
       "solution": "Analyzed branch operations and designed a POS and Kitchen Display System concept with interface prototypes for cashier and kitchen workflows.",
@@ -60,7 +60,7 @@
     "description": "A mobile e-portfolio concept for students to showcase projects, articles, activities, and achievements.",
     "category": "mobile",
     "techStack": ["UI/UX Design", "Figma", "Interactive Prototyping"],
-    "images": ["/images/E-portofolio.jpeg"],
+    "images": ["/images/E-portofolio.webp"],
     "caseStudy": {
       "problem": "Students needed a way to present their projects, articles, activities, and achievements in one portfolio.",
       "solution": "Designed profile and portfolio interfaces, mapped flows for adding projects, publishing articles, and uploading achievements, then built interactive prototypes in Figma.",
